@@ -1,2 +1,2 @@
-| 김준기 | 2025311903 | JKQuantum | https://github.com/QIEclass2025/LadderAndChute |
+| 김성결 | 2025311903 | Line530 | https://github.com/Line530/- |
 
