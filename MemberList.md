@@ -1,4 +1,5 @@
 김준기, JKQuantum, https://github.com/QIEclass2025/LadderAndChute
+김경원, 2025311181, abuddu1007, https://github.com/QIEclass2025/repo1
 조민주, minju0106, https://github.com/minju0106/jominju_week9
 양준우, Junwoo-3314, https://github.com/Junwoo-3314/-.git
 여인영, 2025311883, iyoe0694, https://github.com/iyoe0694/inyoungyoe
